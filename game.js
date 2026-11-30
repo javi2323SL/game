@@ -4,7 +4,7 @@ const OBJETIVO_MARCADOR = 5;         // Lo que exige el protocolo en pantalla
 const INFECTADAS_REALES_SIN_IA = 4;  // En modo sin IA solo hay 4 para que no se pueda completar
 const INFECTADAS_REALES_CON_IA = 5;  // En modo con IA sí están las 5 anomalías reales
 const FALSOS_POSITIVOS_IA = 2;       // 2 radiografías sanas que la IA marcará por error
-const TIEMPO_INICIAL = 60;           // 1 minuto
+const TIEMPO_INICIAL = 30;           // 1 minuto
 
 let modoConIA = false;
 let tiempoRestante = TIEMPO_INICIAL;
